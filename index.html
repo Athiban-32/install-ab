@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tern CLI · Get started</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <span class="logo">tern</span>
+      <nav><a href="#">Docs</a><a href="#">Changelog</a><a href="#">GitHub</a></nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>Ship config changes without the YAML archaeology.</h1>
+        <p class="lede">
+          Tern is a tiny CLI that diffs, validates and promotes environment config across
+          dev, staging and prod in one command.
+        </p>
+      </section>
+
+      <!-- The install section is the experiment. Its contents are chosen by the
+           Flagsmith multivariate flag `install_section`. -->
+      <section id="install" class="install" aria-live="polite">
+        <p class="loading">Loading…</p>
+      </section>
+
+      <section class="features">
+        <div><h3>Diff</h3><p>See exactly what changes between two environments.</p></div>
+        <div><h3>Validate</h3><p>Catch missing keys and type errors before deploy.</p></div>
+        <div><h3>Promote</h3><p>Move a reviewed config forward with an audit trail.</p></div>
+      </section>
+    </main>
+
+    <footer id="debug" class="debug" hidden></footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
